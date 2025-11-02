@@ -1,6 +1,6 @@
 import React from 'react';
 import pageImg from '../../assets/page.png';
-import { CiSearch } from "react-icons/ci";
+import {CiSearch} from 'react-icons/ci';
 
 const Hero = () => {
   return (
@@ -17,13 +17,15 @@ const Hero = () => {
         </p>
 
         {/* Search furniture */}
-        <div className='relative inline-block z-30 '>
+        <div className="relative inline-block z-32 ">
           <input
             type="text"
             placeholder="Search furniture"
             className="w-full md:w-80 px-6 py-2 bg-white/25 text-white rounded-full border border-gray-300 focus:outline-none "
           />
-          <div className='absolute top-1/2 right-3 bg-[#E58411] rounded-full cursor-pointer transform -translate-y-1/2 p-2'><CiSearch /></div>
+          <div className="absolute top-1/2 right-3 bg-[#E58411] rounded-full cursor-pointer transform -translate-y-1/2 p-2">
+            <CiSearch />
+          </div>
         </div>
       </div>
     </section>
