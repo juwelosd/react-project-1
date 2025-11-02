@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+
+@theme{
+    --container-max-width:1560px;
+    --container-padding-x:3rem;
+}
+.container{
+        max-width: var(--container-max-width);
+        padding-left: var(--container-padding-x);
+        padding-right: var(--container-padding-x);
+        margin-left: auto;
+        margin-right: auto;
+}
+.bgimage{
+    background-image: url('./assets/page.png');
+   
+   
+   
+}
